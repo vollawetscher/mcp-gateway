@@ -17,7 +17,8 @@ Ohne Auth, keine sensiblen Tools. Nur hinter der Coolify-Zufallsdomain betreiben
 
 ### Deploy (Coolify)
 
-- Build Pack: Dockerfile, Port 8000, Health-Check `/health`
+- Build Pack: Docker Compose (`docker-compose.yml`) oder alternativ Dockerfile, Port 8000, Health-Check `/health`
+- Compose: Domain im Coolify-UI dem Service `mcp-gateway` auf Port 8000 zuweisen
 - Optional `ALLOWED_HOSTS=<domain>` (aktiviert Host/Origin-Prüfung)
 - In Claude Team als Custom Connector: `https://<domain>/mcp`
 
